@@ -68,3 +68,10 @@ This project provided practical experience in data cleaning, SQL querying, data 
 ## Note
 
 The findings represent descriptive patterns within the analyzed dataset and should not be interpreted as medical or causal conclusions.
+
+## Dataset Source
+
+Dataset downloaded from Kaggle.
+
+The dataset was cleaned and prepared for analysis
+using Microsoft Excel.
